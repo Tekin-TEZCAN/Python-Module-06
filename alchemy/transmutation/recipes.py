@@ -4,5 +4,10 @@ from elements import create_fire
 
 
 def lead_to_gold() -> str:
-    return "Recipe transmuting Lead to Gold: brew "
-    f"'{create_air()}' and '{strength_potion()}' mixed with '{create_fire()}'"
+    message = (
+        "Recipe transmuting Lead to Gold: brew "
+        f"'{create_air()}' and '{strength_potion()}' "
+        f"mixed with '{create_fire()}'"
+    )
+
+    return message
